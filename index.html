@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenithAnime - Your Ultimate Anime & Movie Hub</title>
+    <meta name="description"
+        content="Watch the latest anime and movies in high quality. Subtle, dark, and elegant streaming experience.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="logo">ZENITH</a>
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">TV Shows</a>
+            <a href="#">Trending</a>
+            <a href="#">Latest</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search anime, movies...">
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="assets/hero.png" alt="Featured Anime">
+            </div>
+            <div class="hero-content">
+                <h1>Beyond the Horizon</h1>
+                <p>Join Kaito on an epic journey across dimensions to save the last remnants of magic in a world
+                    consumed by technology.</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary"><i class="fas fa-play"></i> Watch Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="trending">
+            <div class="section-header">
+                <h2>Trending Anime</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="anime-grid" id="trending-grid">
+                <!-- Cards will be injected by JS or hardcoded for initial demo -->
+                <div class="anime-card">
+                    <div class="card-img">
+                        <img src="assets/poster1.png" alt="Anime Poster">
+                        <span class="card-badge">EP 24 / SUB</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Blade of Eternity</h3>
+                        <div class="card-info">
+                            <span>Action, Fantasy</span>
+                            <span>⭐ 8.9</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="anime-card">
+                    <div class="card-img">
+                        <img src="assets/poster2.png" alt="Anime Poster">
+                        <span class="card-badge">MOVIE / DUB</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Whispers of Fate</h3>
+                        <div class="card-info">
+                            <span>Romance, Drama</span>
+                            <span>⭐ 9.2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="anime-card">
+                    <div class="card-img">
+                        <img src="assets/poster3.png" alt="Anime Poster">
+                        <span class="card-badge">EP 12 / SUB</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Neon Shadows</h3>
+                        <div class="card-info">
+                            <span>Cyberpunk, Sci-Fi</span>
+                            <span>⭐ 8.5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="latest">
+            <div class="section-header">
+                <h2>Latest Episodes</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="anime-grid" id="latest-grid">
+                <!-- To be populated via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">ZENITH</a>
+                <p>Zenith is a free streaming platform for anime and movies. We provide a premium experience without the
+                    premium price tag.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Sitemap</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">TV Shows</a></li>
+                    <li><a href="#">Anime</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Social</h4>
+                <ul>
+                    <li><a href="#"><i class="fab fa-discord"></i> Discord</a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 ZenithAnime. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
